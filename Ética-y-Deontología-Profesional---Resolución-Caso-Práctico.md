@@ -9,7 +9,8 @@ _**Cabe aclarar que para elaborar dichas páginas no se había pedido consentimi
 Si, se está cometiendo una infracción al no solicitar el consentimiento correspondiente a los dueños de las mascotas. Si bien la **Ley 25.326** de **PROTECCIÓN DE LOS DATOS PERSONALES** establece en su artículo 5° inciso 2 apartado c, que "no será necesario el consentimiento cuando: _Se trate de listados cuyos datos se limiten a nombre, documento nacional de identidad, identificación tributaria o previsional, ocupación, fecha de nacimiento y domicilio;"_, la relación existente entre la mascota y su dueño es una información privada que requiere del consentimiento libre, expreso e informado. 
 
 ### _2) Si la respuesta a la pregunta anterior fue contestada afirmativamente, responde: ¿Qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?_
-
+Un de la normas vulneradas es del articulo 4 inciso 3 que los datos de tratamiento no pueden ser utilizados para finalidades distintas (publicaron su ficha en una pagina web publica) o incompatibles con aquellas que motivaron su obtención.
+Otra de las normas vulneradas es del articulo 5º inciso 1, que si el titular/dueño no hubiere prestado su consentimiento libre, expreso e informado, que deberá ser por escrito u otro medio que lo equipare. En este caso el dueño no dejo su consentimiento de publicar sus datos personales y los de su mascota.
 ### _3) Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿Dónde podrías denunciarlos y por qué?_
 
 ### _4) Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?._
